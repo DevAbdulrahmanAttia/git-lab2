@@ -25,5 +25,5 @@
 - Deleted the tag locally and remotely.
 - Updated README file with screenshots.
 
-### 📸 Screenshot:
+### Screenshot:
 ![Part 2 Screenshot](Part2LAB2.png)
